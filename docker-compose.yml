@@ -1,0 +1,14 @@
+services:
+  movemend:
+    image: ghcr.io/au12/movemend:latest
+    container_name: movemend
+    ports:
+      - "2824:2824"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped

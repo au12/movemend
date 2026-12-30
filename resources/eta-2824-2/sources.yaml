@@ -1,0 +1,121 @@
+# Every document and page behind the ETA 2824-2 / SW200-1 guide. `file` + `sha256` = resources/fetch.py downloads and verifies it.
+movement: ETA 2824-2 / Sellita SW200-1
+retrieved: 2026-12-30
+sources:
+  - id: eta-ct-15
+    title: "Technical Communication CT 2824-2 FDE 481688 15"
+    publisher: ETA SA Manufacture Horlogère Suisse
+    version: "15"
+    date: 2013-01-17
+    kind: maker
+    url: https://www.comptoir-nicois.com/medias/notices/eta_2824-2.pdf
+    file: eta-ct-2824-2-fde-481688-15.pdf
+    pages: 24
+    sha256: 3209a092d60f5caf80781572d1c73d9d75cd8e6ae2ad1435f979c95f4bd979c8
+    note: "Main geometric source. Vector plan and side views of every part, assembled views of both sides, assembly order, oil points, loosening torque."
+  - id: eta-ih-10
+    title: "Manufacturing Information IH 2824-2 FDE 478720 10"
+    publisher: ETA SA Manufacture Horlogère Suisse
+    version: "10"
+    date: 2010-02-26
+    kind: maker
+    url: https://www.awci.com/wp-content/uploads/2024/08/ETA_2824-2_MANUF_2010_FDE.pdf
+    file: eta-ih-2824-2-fde-478720-10.pdf
+    pages: 16
+    sha256: da1ad93e0fd9c76836b08d82f207b2669865a4b3d3ff84d20c841c40dffd8a33
+    note: "Dimensioned drawings: case, dial, date ring, hand heights, stem. Grades, rate limits, mainspring torque, tools."
+  - id: eta-ct-25
+    title: "Technical Communication CT 2824-2 ESI 481825 25"
+    publisher: ETA SA Manufacture Horlogère Suisse
+    version: "25"
+    date: 2022-10-06
+    kind: maker
+    url: https://shopb2b.eta.ch/technicaldocuments/index/pdf/id/1884/
+    note: "Newest edition found, on ETA's own shop. Used for the 38 h / 42 h power reserve. Its server refused a scripted download, so open it in a browser."
+  - id: eta-ct-10
+    title: "Technical Communication CT 2824-2 FDE 481688 10"
+    publisher: ETA SA Manufacture Horlogère Suisse
+    version: "10"
+    date: 2009-03-27
+    kind: maker
+    url: https://www.awci.com/wp-content/uploads/2024/08/ETA_2824-2_MANUF_2009_FDE.pdf
+    file: eta-ct-2824-2-fde-481688-10.pdf
+    pages: 12
+    sha256: 861a4ead3b091720dec73e4f831054e3f32d7664e80e98f910ffa7a483e35a78
+    note: Older edition, kept for the caliber part numbers (100, 110, 203 and so on).
+  - id: sellita-07
+    title: "Technical documentation SW 200-1, version 07"
+    publisher: Sellita Watch Co S.A.
+    version: "07"
+    date: 2024-09-02
+    kind: maker
+    url: https://www.sellita.ch/scripts/calibres/images/DocTec_SW200-1_7.pdf
+    file: sellita-doctec-sw200-1-07.pdf
+    pages: 28
+    sha256: 511ad6793e8d6969c19c8fb8e459d6623de0aac505d7976a1a6cd0eae894c593
+    note: "From Sellita's own site. Section heights, SW200-1 part shapes and numbers, oil legend, torque in N·mm, stem removal, rate limits."
+  - id: sellita-05
+    title: "Technical documentation SW 200-1, version 05"
+    publisher: Sellita Watch Co S.A.
+    version: "05"
+    date: 2017-08-31
+    kind: maker
+    url: https://clockmetender.net/wp-content/uploads/2021/01/Technical-documentation-Sellita-SW200-1.pdf
+    file: sellita-doctec-sw200-1-05.pdf
+    pages: 26
+    sha256: 3afc9909f30389a318a243dc09e5ec6dac3152a5ef22004425d2514eea06122b
+    note: Older edition, for comparison.
+  - id: counts
+    title: "ETA 2824 train-wheel counts (28,800 bph)"
+    publisher: peterhudson/timegrapher on GitHub
+    date: 2026-10-19
+    kind: measurement
+    url: https://github.com/peterhudson/timegrapher/blob/main/docs/research/2824-train-wheel-counts.md
+    note: "Teeth counted on microscope photos of a real movement. Matches our counts from ETA's outlines on every wheel but one: the drawing gives the seconds wheel 90 teeth, the photo 108. Only 108 gives 28,800 vph, so the model has 108."
+  - id: cade
+    title: "eta-2824-2-watch, a parametric CAD reconstruction"
+    publisher: yepher on GitHub (all rights reserved)
+    kind: cross-check
+    url: https://github.com/yepher/eta-2824-2-watch
+    note: "Read for its list of open questions. No geometry or code from it is used here."
+  - id: practice
+    title: Standard bench practice
+    publisher: Common watchmaking knowledge, not from a maker's sheet
+    kind: practice
+    note: Steps marked with this have no maker's document behind them.
+  - id: wrt-11734
+    title: "ETA cal. 2824-2 (17 jewels) disassembly/assembly"
+    publisher: Watch Repair Talk
+    kind: bench report
+    url: https://www.watchrepairtalk.com/topic/11734-eta-cal-2824-2-17-jewels-disassemblyassembly/
+    note: Cannon pinion friction and reversing wheel advice.
+  - id: calibercorner-sw
+    title: "Sellita Caliber SW200 VS SW200-1"
+    publisher: Caliber Corner
+    kind: bench report
+    url: https://calibercorner.com/sellita-caliber-sw200-vs-sw200-1/
+    note: Broken ratchet wheel teeth on both versions.
+  - id: wus-5480599
+    title: "Sellita SW200-1 ratchet wheel replacement"
+    publisher: WatchUSeek forum
+    kind: bench report
+    url: https://www.watchuseek.com/threads/sellita-sw200-1-ratchet-wheel-replacement.5480599/
+    note: Links stuck reversing wheels to ratchet tooth damage.
+  - id: watchmakerchris
+    title: "Sellita SW-200-1 Reversing Wheels Replacement"
+    publisher: Watchmaker Chris
+    kind: bench report
+    url: https://watchmakerchris.com/projects-pages.php?page=41
+    note: Read as a search excerpt; the page itself didn't load.
+  - id: wus-2322506
+    title: "ETA 2824 winding issue"
+    publisher: WatchUSeek forum
+    kind: bench report
+    url: https://www.watchuseek.com/threads/eta-2824-winding-issue.2322506/
+    note: Rotor spin while hand winding.
+  - id: wus-5548084
+    title: "ETA2824-2 / SW200 keyless works driving me crazy"
+    publisher: WatchUSeek forum
+    kind: bench report
+    url: https://www.watchuseek.com/threads/eta2824-2-sw200-keyless-works-driving-me-crazy.5548084/
+    note: Stem release and keyless works trouble.

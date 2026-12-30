@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Movemend: ETA 2824-2 and Sellita SW200-1</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="A 3D teardown and repair guide for the ETA 2824-2 and Sellita SW200-1. Pick a repair, follow it part by part, then run it backward with oil and torque.">
+<meta name="theme-color" content="#c9c6c0"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest">
+</head><body data-mode="guide">
+<main id="view"><canvas id="c" tabindex="0" aria-label="3D view of the movement. Drag to turn, scroll or pinch to zoom, tap a part for its name and number."></canvas><div id="labels" aria-hidden="true"></div>
+<div id="modes"><button data-m="guide" aria-pressed="true">Repair</button><button data-m="explore" aria-pressed="false">Explore</button><button data-m="ref" aria-pressed="false">Reference</button></div>
+<button id="fit" class="btn">Reset view</button><div id="info" hidden></div>
+<div id="load"><b>Movemend</b><span id="pc">Loading the movement</span><div id="bar"><i></i></div></div></main>
+<aside id="side"><header><h1>Movemend</h1><div id="cal" role="group" aria-label="Caliber"></div></header>
+<div class="gd"><label class="f" for="job">What's wrong with it?</label><select id="job"></select><p id="n" aria-live="polite"></p><div id="card"></div><details id="steps" open><summary>All steps</summary><ol id="list"></ol></details></div>
+<div class="ex"><h2>Look inside</h2><p>Drag to turn it, scroll to zoom, and tap any part for its name and number.</p>
+<label class="ck"><input type="checkbox" id="run">Run it</label><div id="runbox" hidden><label class="f" for="speed2">Speed</label><select id="speed2"><option value="1">Real time, 8 beats a second</option><option value="0.1">10 times slower</option><option value="0.02" selected>50 times slower</option><option value="60">60 times faster (train only)</option></select><p id="runtext" class="mut"></p></div>
+<label class="f" for="ex">Pull apart</label><input type="range" id="ex" min="0" max="1" step="0.001" value="0">
+<label class="ck"><input type="checkbox" id="flip">Dial side up</label><label class="ck"><input type="checkbox" id="weight" checked>Show the automatic winding</label><label class="ck"><input type="checkbox" id="xray">See through plates and bridges</label><label class="ck"><input type="checkbox" id="cut">Cut in half</label><label class="ck"><input type="checkbox" id="deco" checked>Decorated finish</label></div>
+<div class="rf" id="ref"></div></aside>
+<footer id="dock"><div id="tl" class="gd"><div id="ticks"></div><input type="range" id="t" min="0" max="1" step="0.01" value="0" aria-label="Teardown timeline"></div>
+<div id="row" class="gd"><button class="btn" id="prev">Back</button><button class="btn go" id="next">Start</button><button class="btn" id="again">Replay</button><button class="btn" id="play">Play all</button><span class="sp"></span><button class="btn" id="dir" hidden>Put it back</button><span id="speedl"><select id="speed" aria-label="Playback speed"><option value="0.5">Half speed</option><option value="1" selected>Normal speed</option><option value="2">Double speed</option></select></span></div>
+<p class="ex rf foot">Arrow keys step through a repair. Escape closes a part card.</p></footer>
+<script type="module" src="./src/main.js"></script></body></html>

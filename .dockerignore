@@ -1,0 +1,7 @@
+node_modules
+dist
+web/public/movements
+.git
+docs
+resources/*/documents
+resources/*/measurements

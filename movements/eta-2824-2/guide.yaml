@@ -1,0 +1,445 @@
+# The teardown as data. Everything the viewer shows comes from this file and parts.json.
+# How to edit it: docs/adding-a-movement.md. Sources are keyed to resources/eta-2824-2/sources.yaml.
+id: eta-2824-2
+name: ETA 2824-2 / Sellita SW200-1
+calibers:
+  eta-2824-2:
+    name: ETA 2824-2
+    short: ETA
+    jewels: 25
+    facts:
+      - [Diameter, "26.00 mm overall, 25.60 mm case fit (11½ lignes)"]
+      - [Height, 4.60 mm]
+      - [Beat, "28,800 vph (4 Hz)"]
+      - [Lift angle, 50°]
+      - [Power reserve, "38 h minimum, 42 h typical"]
+      - [Jewels, "25"]
+      - [Hand winding, "27 crown turns to full, 100 turns/min at most with the automatic module on"]
+    rate:
+      - {grade: Standard, positions: 2, mean: "+12 ±12 s/d", spread: "30 s/d", iso: "±20 s/d"}
+      - {grade: Elaborated, positions: 3, mean: "+7 ±7 s/d", spread: "20 s/d", iso: "±15 s/d"}
+      - {grade: Top, positions: 5, mean: "+4 ±4 s/d", spread: "15 s/d", iso: "±10 s/d"}
+      - {grade: Chronometer, positions: 5, mean: COSC limits, spread: COSC limits, iso: COSC limits}
+    src: [eta-ih-10, eta-ct-25]
+  sw200-1:
+    name: Sellita SW200-1
+    short: Sellita
+    jewels: 26
+    facts:
+      - [Diameter, "26.00 mm overall, 25.60 mm case fit (11½ lignes)"]
+      - [Height, 4.60 mm]
+      - [Beat, "28,800 vph (4 Hz)"]
+      - [Lift angle, 50°]
+      - [Power reserve, "38 h minimum, 41 h typical"]
+      - [Jewels, "26, the extra one in the barrel bridge"]
+      - [Hand winding, "27 crown turns to full, 100 turns/min at most with the automatic module on"]
+    rate:
+      - {grade: Elaborated, positions: 3, mean: "+7 ±7 s/d", spread: "20 s/d", iso: "±15 s/d"}
+      - {grade: Top, positions: 5, mean: "+4 ±4 s/d", spread: "15 s/d", iso: "±10 s/d"}
+      - {grade: Chronometer, positions: 5, mean: COSC limits, spread: COSC limits, iso: COSC limits}
+    src: [sellita-07]
+amplitude: "315° at most fully wound, dial up. 200° at least after 24 hours, crown left (6H)."
+
+oils:
+  thick: {name: Thick oil or grease, use: Moebius HP-1300 or D5, color: "#e0761a"}
+  fine: {name: Fine oil, use: Moebius 9010, color: "#2f8fd6"}
+  tiny: {name: "Fine oil, barely any", use: "Moebius 9010, very small quantity", color: "#6cc4ea"}
+  pallet: {name: Pallet stone oil, use: "Moebius 9410 or 9415 (ETA: 941 or 9415)", color: "#c23fa8"}
+  grease: {name: Friction grease, use: Moebius 9501 or Jismaa 124, color: "#c9a400"}
+
+# eta / sw = position on the maker's parts sheet, ref = part number printed there
+parts:
+  "1": {name: Main plate, eta: "1", sw: "1", ref: {eta: "100"}, note: "Brass, nickel plated. Five of the jewels and the steel center tube are fitted to it."}
+  "1-1-a": {name: Dial fastener, eta: "1-1", sw: "1-2", ref: {eta: "144", sw: 010.300.00001}, qty: 2, note: "Swings to grip a dial foot."}
+  "1-1-b": {name: Dial fastener, eta: "1-1", sw: "1-2", ref: {eta: "144", sw: 010.300.00001}, qty: 2, note: "Swings to grip a dial foot."}
+  "1-2": {name: Lower shock setting, eta: "1-2", sw: "1-1", ref: {eta: "3025"}, note: "Holds the balance staff's dial-side pivot in a sprung jewel."}
+  "2": {name: Sliding pinion, eta: "2", sw: "2", ref: {eta: 31.121.00, sw: 031.121.00001}, note: "Slides on the stem's square. Ratchet teeth for winding on one end, crown teeth for setting on the other."}
+  "3": {name: Winding pinion, eta: "3", sw: "3", ref: {eta: 31.120.00, sw: 031.120.00001}, note: "Turns the crown wheel when you wind by hand."}
+  "4": {name: Winding stem, eta: "4", sw: "4", ref: {eta: 51.010.21}, note: "Shown with the test crown it ships with. Thread 0.90 mm."}
+  "5": {name: Corrector lever, eta: "5", sw: "5", ref: {eta: 53.061.00, sw: 053.026.00001}, note: "Carries the setting wheel and swings it between the date and the hands."}
+  "6": {name: Setting lever, eta: "6", sw: "6", ref: {eta: 51.080.06, sw: 051.080.00001}, note: "Its pin sits in the stem's groove. Its pivot shows through the plate; that is the stem release."}
+  "7": {name: Yoke, eta: "7", sw: "7", ref: {eta: 51.050.00, sw: 051.050.00001}, note: "Moves the sliding pinion."}
+  "8": {name: Setting lever jumper, eta: "8", sw: "8", ref: {eta: 51.090.00, sw: 051.090.00001}, note: "One stamped part that is the cover plate and both springs."}
+  "9": {name: Escape wheel, eta: "9", sw: "9", ref: {eta: 30.040.00}, note: "20 teeth, 9-leaf pinion. One turn every 5 seconds."}
+  "10": {name: Intermediate wheel, eta: "10", sw: "10", ref: {eta: 30.012.06, sw: 030.014.00001}, note: "77 teeth, 17-leaf pinion. Sellita calls it the great wheel."}
+  "11": {name: Third wheel, eta: "11", sw: "11", ref: {eta: 30.025.00, sw: 030.025.00001}, note: "90 teeth, 13-leaf pinion. One turn every 10 minutes. Its long pinion also drives the hands."}
+  "12": {name: Seconds wheel, eta: "12", sw: "12", ref: {eta: 30.027.00}, note: "108 teeth, 9-leaf pinion. One turn a minute; the seconds hand sits on its tip."}
+  "13": {name: Train bridge, eta: "13", sw: "13", ref: {eta: 10.048.07}, note: "Four jewels."}
+  "14": {name: Barrel with mainspring, eta: "14", sw: "14", ref: {eta: 20.010.00}, note: "101 teeth. One turn in about 5 hours 52 minutes. Supplied complete."}
+  "15": {name: Stop lever, eta: "15", sw: "15", ref: {eta: 56.070.00, sw: 056.070.00001}, note: "Brakes the balance when you pull the crown all the way out."}
+  "16": {name: Barrel bridge, eta: "16", sw: "16", ref: {eta: 10.041.07}, note: "On the SW200-1 the barrel arbor turns in a 26th jewel here. ETA uses the plain bridge."}
+  "17": {name: Click, eta: "17", sw: "17", ref: {eta: 51.120.00, sw: 051.120.00001}, note: "Its upright pin stops the crown wheel from running back."}
+  "18": {name: Click spring, eta: "18", sw: "18", ref: {eta: 61.080.00, sw: 061.080.00001}, note: "A 2.3 mm hairpin. The part most likely to be lost."}
+  "19": {name: Crown wheel, eta: "19", sw: "19", ref: {eta: 31.023.00, sw: 031.023.00001}, note: "26 teeth."}
+  "20": {name: Ratchet wheel, eta: "20", sw: "20", ref: {eta: 31.020.00, sw: 031.020.00001}, note: "63 teeth. Winds the mainspring from both the crown and the rotor."}
+  "21": {name: Pallet fork, eta: "21", sw: "21", ref: {eta: 40.010.00}, note: "Two ruby stones."}
+  "22": {name: Pallet bridge, eta: "22", sw: "22", ref: {eta: 10.057.07}, note: "Two screws on the ETA, one on the Sellita."}
+  "23": {name: Balance with hairspring, eta: "23", sw: "23", ref: {eta: 40.050.21}, note: "Supplied timed as a set with its hairspring and stud."}
+  "23-stud": {name: Hairspring stud, eta: "23", sw: "23", note: "Part of the balance. It clips into the stud holder."}
+  "24-1": {name: Balance bridge, eta: "24-1", sw: "24-1", ref: {eta: 10.058.61}}
+  "24-2": {name: Stud holder, eta: "24-2", sw: "24-2", ref: {eta: 40.200.06, sw: 040.200.00003}, note: "Turning it sets the beat error."}
+  "24-3": {name: Regulator, eta: "24-3", sw: "24-3, 24-4", ref: {eta: 40.302.21, sw: 040.341.00028}, note: "Its two pins set how much of the hairspring works. Sellita lists the head and the pointer separately."}
+  "24-4": {name: Regulator screw, eta: "24-4", sw: "24-5", ref: {eta: 40.380.00, sw: 040.380.00001}, note: "Eccentric screw that moves the regulator a little at a time."}
+  "24-5": {name: Upper shock setting, eta: "24-5", sw: "24-6", ref: {eta: 70.530.00}}
+  "25": {name: Automatic module frame, eta: "25", sw: "25", ref: {eta: 12.030.07}}
+  "26": {name: Ratchet driving wheel, eta: "26", sw: "26", ref: {eta: 32.033.00, sw: 032.033.00001}, note: "61 teeth, 9-leaf pinion."}
+  "27": {name: Auxiliary reversing wheel, eta: "27", sw: "27", ref: {eta: 32.030.00, sw: 032.038.00038}, note: "Factory lubricated. Don't wash it."}
+  "28": {name: Reversing wheel, eta: "28", sw: "28", ref: {eta: 32.037.00, sw: 032.037.00088}, note: "Factory lubricated. Don't wash it. It drives the reduction wheel."}
+  "29": {name: Reduction wheel, eta: "29", sw: "29", ref: {eta: 32.031.06, sw: 032.031.00001}, note: "47 teeth, 9-leaf pinion."}
+  "30": {name: Automatic module lower bridge, eta: "30", sw: "30", ref: {eta: 12.051.07, sw: 012.051.00001}}
+  "31-1": {name: Oscillating weight, eta: "31-1", sw: "31-1", ref: {eta: 22.010.00}, note: "Heavy metal segment."}
+  "31-2": {name: Rotor ball bearing, eta: "31-2", sw: "31-2", ref: {eta: 22.040.00}, note: "38 teeth on the outer race."}
+  "32": {name: Setting wheel, eta: "32", sw: "34", ref: {eta: 31.100.00, sw: 031.100.00001}, note: "12 teeth. One end is beveled; the beveled end faces the dial."}
+  "33": {name: Cannon pinion with driving wheel, eta: "33", sw: "32", ref: {eta: 31.083.00}, note: "The wheel slips on the pinion so you can set the time. Replace it as a pair if it is loose."}
+  "34": {name: Minute wheel, eta: "34", sw: "33", ref: {eta: 31.041.00, sw: 031.041.00001}, note: "36 teeth, 12-leaf pinion."}
+  "35": {name: Date corrector, eta: "35", sw: "35", ref: {eta: 53.200.06, sw: 053.200.00001}, note: "Three-pointed star that quick-sets the date."}
+  "36": {name: Date ring, eta: "36", sw: "41", ref: {eta: 91.440.22, sw: 091.440.00010}, note: "31 teeth, 23.30 mm across."}
+  "37": {name: Hour wheel, eta: "37", sw: "40", ref: {eta: 31.046.06}, note: "64 teeth. The thin sprung washer keeps it down against the dial."}
+  "38": {name: Date driving wheel, eta: "38", sw: "37", ref: {eta: 33.020.00, sw: 033.020.00001}, note: "64 teeth, one turn a day. Its sprung finger moves the date."}
+  "39": {name: Minute train bridge, eta: "39", sw: "36", ref: {eta: 10.062.00, sw: 010.062.00001}}
+  "40": {name: Date jumper, eta: "40", sw: "38", ref: {eta: 53.080.00, sw: 053.080.00001}, note: "Spring that locates the date ring."}
+  "41": {name: Date jumper cover plate, eta: "41", sw: "39", ref: {eta: 13.111.06, sw: 013.111.00001}}
+  "41-wheel": {name: Date intermediate wheel, eta: "41", sw: "39", note: "24 and 12 teeth. Riveted to the cover plate; not sold alone."}
+  "42": {name: Setting wheel clip, eta: "42", ref: {eta: 81.171.00}, note: "On ETA's sheet only. Sellita's sheet shows no clip here."}
+  "43": {name: Dial support ring, eta: "43", sw: "42", ref: {eta: 10.106.00, sw: 010.106.00006}}
+  "902": {name: Crown wheel screw, eta: "902", sw: "102", note: "LEFT-HAND thread. Turn it clockwise to undo it."}
+  "903": {name: Ratchet wheel screw, eta: "903", sw: "103"}
+  "904": {name: Lower bridge screw, eta: "904", sw: "104"}
+  "906": {name: Rotor screw, eta: "906", sw: "106"}
+  "907": {name: Shouldered screw, eta: "907", sw: "107"}
+screwNames: {"900": Countersunk screw, "901": Countersunk screw, "905": Automatic module screw}
+# least torque that should be needed to undo each screw, N·mm
+torque:
+  eta-2824-2: {"900": 12, "901": 12, "902": 16, "903": 16, "904": 12, "905": 16, "906": 18, "907": 8}
+  sw200-1: {"900": 12, "901": 12, "902": 16, "903": 16, "904": 12, "905": 16, "906": 16, "907": 8}
+
+units:
+  rotor: {name: Oscillating weight, kids: ["31-1", "31-2"]}
+  auto: {name: Automatic module, kids: ["25", "26", "27", "28", "29", "30", "904"]}
+  cock: {name: Balance and bridge, kids: ["24-1", "24-2", "24-3", "24-4", "24-5", "23", "23-stud"]}
+  datecover: {name: Date jumper cover plate, kids: ["41", "41-wheel"]}
+
+# op: [verb, id or unit, extra]. screw = undo and lay out, lift = take off, letdown = release the mainspring, pull = draw out sideways
+steps:
+  - id: rotor
+    name: Take off the oscillating weight
+    refit: Fit the oscillating weight
+    side: back
+    needs: []
+    tool: 1.60 mm screwdriver
+    ops: [[screw, "906"], [lift, rotor]]
+    cam: [20, 48, 52]
+    text: "Hold the weight still with pegwood and undo the center screw. The weight lifts off with its ball bearing."
+    warn: "Don't let the weight swing while the blade is in the slot. A slip scratches the bridges."
+    back: "Settle the bearing's teeth into the reversing wheels, then tighten the screw while you hold the weight. It should spin freely and coast to a stop."
+    oil:
+      - {type: tiny, at: [0, 1.43, 4.2], where: "Ball bearing"}
+    src: [sellita-07:15, eta-ct-15:16]
+  - id: auto
+    name: Remove the automatic module
+    refit: Fit the automatic module
+    side: back
+    needs: [rotor]
+    tool: 1.00 mm screwdriver
+    ops: [[screw, "905-1"], [screw, "905-2"], [lift, auto]]
+    cam: [28, 44, 50]
+    text: "Two dark screws hold the module. Remove them and lift it straight up. All five wheels stay sandwiched inside it."
+    back: "Lower it flat. Turn the crown a little so the driving wheel's pinion drops into the ratchet wheel, and only then start the screws."
+    src: [sellita-07:15, eta-ct-15:16]
+  - id: letdown
+    name: Let down the mainspring
+    refit: Wind it a few turns
+    side: back
+    needs: [auto]
+    tool: Pegwood, crown
+    ops: [[letdown, "20"]]
+    cam: [14, 40, 44, -3, 5]
+    text: "Hold the crown between finger and thumb and take up the load. Push the click away from the crown wheel with pegwood and let the crown turn back slowly through your fingers until the spring is empty."
+    warn: "A wound spring lets go through the whole train at once. Never lift the pallet fork or a train wheel before this step."
+    back: "Nothing to undo. Wind it a few turns once the pallets are in and the train should run down cleanly."
+    note: "The makers' sheets start from an unwound movement, so this step is standard bench practice."
+    src: [practice]
+  - id: balance
+    name: Lift off the balance
+    refit: Fit the balance
+    side: back
+    needs: [rotor]
+    tool: 1.00 mm screwdriver, tweezers
+    ops: [[screw, "901-24"], [lift, cock]]
+    cam: [40, 36, 40, 6, 0]
+    text: "Remove one screw and ease the bridge up at the notch beside it. The balance hangs from its hairspring, so lift slowly, let it swing clear, and lay the bridge down upside down with the balance resting on top."
+    warn: "Never pull. If the balance doesn't follow freely, the impulse jewel is still in the fork."
+    back: "Lower it with the impulse jewel inside the fork's horns. Give the plate a gentle turn; the balance should start swinging before you tighten the screw."
+    oil:
+      - {type: fine, at: [6.6, 0.36, 3.45], where: "Upper cap jewel"}
+      - {type: fine, at: [6.6, 0.36, 0.42], where: "Lower cap jewel"}
+    src: [sellita-07:14, eta-ct-15:14]
+  - id: pallets
+    name: Remove the pallet fork
+    refit: Fit the pallet fork
+    side: back
+    needs: [balance, letdown]
+    tool: 1.00 mm screwdriver, tweezers
+    ops: [[screw, "901-22-1"], [screw, "901-22-2"], [lift, "22"], [lift, "21"]]
+    cam: [44, 40, 34, 5, -1]
+    text: "{eta: Two screws hold | sw: One screw holds} the small bridge. Lift the bridge, then the fork by its body, not its stones."
+    warn: "Check once more that the mainspring is let down."
+    back: "Lower the bridge and find the pivot before you tighten. The fork must flick side to side under its own weight with the screws home."
+    oil:
+      - {type: pallet, at: [4.5, -2.85, 1.2], where: "Impulse face of the exit stone, a trace, spread over several teeth"}
+    note: "Leave the fork's pivots dry. Neither maker marks an oil point there."
+    src: [sellita-07:14, eta-ct-15:14]
+  - id: ratchet
+    name: Remove the ratchet wheel
+    refit: Fit the ratchet wheel
+    side: back
+    needs: [letdown]
+    tool: 1.40 mm screwdriver
+    ops: [[screw, "903"], [lift, "20"]]
+    cam: [10, 42, 42, -4, 3]
+    text: "Hold the wheel with pegwood and undo its screw. This one is a normal right-hand thread."
+    back: "Seat the square hole fully on the barrel arbor before you tighten."
+    note: "Look at every tooth. Broken ratchet teeth are the best known fault of this family, and the bits have to be found."
+    src: [sellita-07:13, eta-ct-15:12]
+  - id: crown
+    name: Remove the crown wheel
+    refit: Fit the crown wheel
+    side: back
+    needs: [ratchet]
+    tool: 1.40 mm screwdriver
+    ops: [[screw, "902"], [lift, "19"]]
+    cam: [4, 42, 42, 0, 6]
+    text: "The wide-collared screw has a left-hand thread. Turn it clockwise to undo it."
+    warn: "Turned the usual way it only gets tighter, and the slot or the thread goes first."
+    back: "Tighten it counterclockwise."
+    oil:
+      - {type: thick, at: [-2.05, 7.0, 3.36], where: "Crown wheel seat, both sides"}
+      - {type: thick, at: [0.9, 7.0, 3.36], where: "Crown wheel seat, both sides"}
+    src: [sellita-07:13, eta-ct-15:12]
+  - id: click
+    name: Take out the click and its spring
+    refit: Fit the click and its spring
+    side: back
+    needs: [crown]
+    tool: Fine tweezers, pegwood
+    ops: [[lift, "18"], [lift, "17"]]
+    cam: [22, 46, 32, 2, 6]
+    text: "Pin the spring with pegwood while you lift one end, then lift the click out of its hole."
+    warn: "The spring weighs next to nothing and jumps. Work inside a clear bag or keep a finger over it."
+    back: "Click first with its pin up, then the spring in its slot with the open end against the click."
+    oil:
+      - {type: thick, at: [3.66, 6.73, 2.8], where: "Click pivot"}
+      - {type: tiny, at: [2.2, 6.6, 2.76], where: "Where the spring touches the click"}
+    src: [sellita-07:13, eta-ct-15:12]
+  - id: barrel
+    name: Lift the barrel bridge and barrel
+    refit: Fit the barrel and its bridge
+    side: back
+    needs: [crown, balance]
+    tool: 1.00 mm screwdriver
+    ops: [[screw, "901-16-1"], [screw, "901-16-2"], [screw, "901-16-3"], [lift, "16"], [lift, "14"], [lift, "15"]]
+    cam: [8, 46, 52]
+    text: "Three screws hold the bridge. Pry it up evenly at the edge slots; it sits on tight pins. The barrel lifts out next, and the thin stop lever comes off its post."
+    warn: "The stop lever is loose once the bridge is off. Note which way it lies."
+    back: "Stop lever first, with its fork in the sliding pinion's groove. Then the barrel, then the bridge. Check that the arbor turns before you tighten."
+    oil:
+      - {type: thick, at: [-5.8, 2.89, 3.1], where: "Barrel arbor, top"}
+      - {type: thick, at: [-5.8, 2.89, 0.5], where: "Barrel arbor, bottom"}
+    note: "Both makers supply the barrel complete with its spring. Many watchmakers replace the whole barrel rather than open it."
+    src: [sellita-07:13, eta-ct-15:12]
+  - id: train
+    name: Lift the train bridge and wheels
+    refit: Fit the wheels and train bridge
+    side: back
+    needs: [barrel, pallets]
+    tool: 1.00 mm screwdriver, tweezers
+    ops: [[screw, "901-13-1"], [screw, "901-13-2"], [lift, "13"], [lift, "12"], [lift, "11"], [lift, "10"], [lift, "9"]]
+    cam: [-16, 46, 50]
+    text: "Two screws, then pry the bridge up evenly. Lift the wheels from the top down. The seconds wheel has a long arbor that runs through the center tube, so draw it straight up."
+    warn: "The escape wheel's pivots are under 0.1 mm thick. Lift it by the rim."
+    back: "Escape wheel, intermediate wheel, third wheel, seconds wheel. Rest the bridge on top and nudge each pivot into its jewel. Press only when every wheel turns. The whole train should spin when you push the barrel teeth."
+    oil:
+      - {type: thick, at: [-6.05, -4.18, 3.2], where: "Intermediate wheel jewel"}
+      - {type: thick, at: [-2.49, -2.8, 3.24], where: "Third wheel jewel"}
+      - {type: fine, at: [0, 0, 3.3], where: "Seconds wheel jewel"}
+      - {type: fine, at: [2.1, -3.07, 3.3], where: "Escape wheel jewel"}
+      - {type: tiny, at: [0, 0, 1.4], where: "Seconds wheel pipe"}
+    note: "Sellita marks the third wheel's jewel with the same thick oil as the intermediate wheel. Oil the dial-side jewels of the same wheels to match."
+    src: [sellita-07:12, eta-ct-15:10]
+  - id: feet
+    name: Take out the dial fasteners
+    refit: Fit the dial fasteners
+    side: back
+    needs: []
+    tool: Tweezers
+    ops: [[lift, "1-1-a"], [lift, "1-1-b"]]
+    cam: [0, 50, 48]
+    text: "The two hooks on the rim turn on small pins. Swing each one out and lift it off. They only need to come off for cleaning."
+    back: "Refit them open, then swing them closed on the dial feet."
+    src: [sellita-07:11, eta-ct-15:8]
+  - id: ring
+    name: Lift off the dial support ring
+    refit: Fit the dial support ring
+    side: dial
+    needs: []
+    tool: Tweezers
+    ops: [[lift, "43"]]
+    cam: [0, 52, 54]
+    text: "With the hands and dial already off, the thin ring around the edge simply lifts away."
+    back: "Press it down evenly. Its two notches line up with the dial's."
+    src: [sellita-07:16, eta-ct-15:18]
+  - id: hour
+    name: Lift off the hour wheel
+    refit: Fit the hour wheel
+    side: dial
+    needs: []
+    tool: Tweezers
+    ops: [[lift, "37"]]
+    cam: [0, 50, 40]
+    text: "It lifts straight off the cannon pinion with its sprung washer."
+    back: "Drop it on with the washer up, toward the dial."
+    oil:
+      - {type: thick, at: [0, 0.5, -0.5], where: "Cannon pinion, where the hour wheel turns"}
+    src: [sellita-07:16, eta-ct-15:18]
+  - id: date
+    name: Remove the date jumper and ring
+    refit: Fit the date ring and jumper
+    side: dial
+    needs: [ring, hour]
+    tool: 1.20 mm screwdriver, tweezers
+    ops: [[screw, "900-41"], [lift, datecover], [lift, "40"], [lift, "36"], [lift, "38"]]
+    cam: [-8, 48, 50]
+    text: "Keep a finger over the plate while you undo its screw, because the date jumper underneath is a spring under load. Lift the plate, then the jumper, the date ring, and the driving wheel."
+    warn: "Don't do this with the date part way through a change."
+    back: "Driving wheel, ring, jumper, plate. Hold the jumper's spring back with a fine oiler so it lands between two teeth."
+    oil:
+      - {type: thick, at: [3.58, -5.31, 0.9], where: "Date driving wheel post hole"}
+      - {type: thick, at: [0.31, -4.22, 0.1], where: "Date intermediate wheel post"}
+      - {type: thick, at: [0.42, -8.15, 0.3], where: "Date jumper tip, three times over"}
+    note: "Sellita's routine for the jumper: oil it, quick-set the date about 10 days, and repeat until it has been oiled three times."
+    src: [sellita-07:16, eta-ct-15:18]
+  - id: motion
+    name: Remove the motion works
+    refit: Fit the motion works
+    side: dial
+    needs: [date]
+    tool: 1.20 mm screwdriver, tweezers
+    ops: [[screw, "907"], [lift, "39"], [lift, "42"], [lift, "35"], [lift, "32"], [lift, "34"], [lift, "33"]]
+    cam: [4, 50, 42, 0, 4]
+    text: "Remove the shouldered screw and the bridge, then the {eta: clip, | sw: \"\"} date corrector, setting wheel, and minute wheel. The cannon pinion lifts off the center tube with its driving wheel."
+    back: "Cannon pinion first, then the minute wheel, setting wheel, and corrector. The setting wheel's beveled end faces the dial."
+    warn: "The shouldered screw needs only 8 N·mm. It is the easiest one here to overtighten."
+    oil:
+      - {type: grease, at: [0.9, 0, 0.78], where: "Friction joint of the cannon pinion's driving wheel, both sides"}
+      - {type: thick, at: [0, 0.35, 0.2], where: "Center tube"}
+      - {type: thick, at: [0.81, 3.53, 0.2], where: "Minute wheel post"}
+      - {type: thick, at: [-0.12, 7.21, 0.3], where: "Setting wheel post"}
+      - {type: tiny, at: [-2.4, 6.8, 0.2], where: "Date corrector"}
+    src: [sellita-07:16, eta-ct-15:18]
+  - id: keyless
+    name: Strip the keyless works
+    refit: Fit the keyless works
+    side: dial
+    needs: [motion]
+    tool: 1.20 mm screwdriver, pegwood
+    ops: [[screw, "900-8"], [lift, "8"], [lift, "7"], [lift, "6"], [lift, "5"]]
+    cam: [6, 50, 34, 1, 8]
+    text: "Take a photo first. Hold the jumper down with pegwood, remove its screw, and let the springs relax before you lift it. The yoke, setting lever, and corrector lever follow."
+    warn: "The jumper is also two springs. It will flick the levers across the room if you let go early."
+    back: "Corrector lever, setting lever, yoke, jumper. The setting lever's pin goes in the stem's groove and the yoke's tab in the sliding pinion's. Try all three crown positions before you go on."
+    oil:
+      - {type: thick, at: [1.98, 8.89, 1.2], where: "Corrector lever pivot"}
+      - {type: thick, at: [-1.39, 11.07, 0.85], where: "Setting lever pivot"}
+      - {type: thick, at: [5.74, 9.29, 0.5], where: "Yoke pivot"}
+      - {type: thick, at: [-2.85, 9.6, 0.4], where: "Setting lever, where the jumper rides"}
+      - {type: thick, at: [0, 9.13, 0.85], where: "Yoke, in the sliding pinion's groove"}
+    src: [sellita-07:11, eta-ct-15:8]
+  - id: stem
+    name: Draw the stem and pinions
+    refit: Fit the stem and pinions
+    side: dial
+    needs: [keyless]
+    tool: Tweezers
+    ops: [[pull, "4"], [lift, "3"], [lift, "2"]]
+    cam: [30, 38, 50, 0, 8]
+    text: "Pull the stem straight out and the winding pinion and sliding pinion fall free of their slot."
+    warn: "On a complete watch, release it first: pull the crown to the hand-setting position, press the setting lever's pivot from the back with a 1.00 mm screwdriver, and draw the stem. Both makers warn against sharp points here, which push the lever too deep and jam it."
+    back: "Winding pinion toward the crown, sliding pinion inside it, ratchet teeth facing each other."
+    oil:
+      - {type: thick, at: [0, 12.0, 1.3], where: "Stem bearing"}
+      - {type: thick, at: [0, 10.6, 1.45], where: "Setting lever groove"}
+      - {type: thick, at: [0, 8.2, 1.45], where: "Stem square"}
+      - {type: thick, at: [0, 6.4, 1.6], where: "Stem pilot"}
+      - {type: thick, at: [0.6, 9.62, 1.3], where: "Ratchet teeth of both pinions"}
+    src: [sellita-07:11, sellita-07:18, eta-ct-15:8]
+  - id: autostrip
+    name: Strip the automatic module
+    refit: Assemble the automatic module
+    side: back
+    needs: [auto]
+    bench: auto
+    tool: 1.00 mm screwdriver, tweezers
+    ops: [[screw, "904"], [lift, "30"], [lift, "29"], [lift, "28"], [lift, "27"], [lift, "26"]]
+    cam: [24, 44, 44]
+    text: "Work on the module upside down on the bench. Undo its single screw. The lower bridge lifts off and the wheels follow."
+    warn: "Don't wash or oil the inside of the two reversing wheels. Both makers supply them already lubricated and say to replace them if they are dirty or rusty."
+    back: "Driving wheel, auxiliary reversing wheel, reversing wheel, reduction wheel, bridge. Line up four pivots, check that everything spins, then tighten."
+    oil:
+      - {type: thick, at: [-4.77, -1.11, 3.1], where: "Driving wheel post"}
+      - {type: fine, at: [3.32, -3.24, 2.74], where: "Auxiliary reversing wheel jewels", sw: thick}
+      - {type: fine, at: [-0.76, -4.57, 2.74], where: "Reversing wheel jewels", sw: thick}
+      - {type: fine, at: [-3.62, -4.16, 2.74], where: "Reduction wheel jewels", sw: thick}
+    note: "The makers disagree here. ETA marks the six module jewels for fine oil, Sellita for thick."
+    src: [sellita-07:15, eta-ct-15:16]
+
+jobs:
+  - {id: full, name: Complete overhaul, goals: all, line: "Every part on the bench, then back together with oil and torque."}
+  - {id: windhard, name: "Rotor spins when you hand wind", goals: [autostrip], line: "The reversing wheels aren't releasing."}
+  - {id: teeth, name: "Winding slips, clicks, or skips", goals: [crown], line: "Usually broken teeth on the ratchet wheel."}
+  - {id: rotor, name: "Rotor is noisy or loose", goals: [rotor], line: "The ball bearing or its screw."}
+  - {id: reserve, name: "Short power reserve", goals: [barrel, autostrip], line: "The mainspring, the barrel wall, or the automatic winding."}
+  - {id: amplitude, name: "Low amplitude or stops", goals: [train], line: "Dirt and dry oil in the train and escapement."}
+  - {id: datejob, name: "Date won't change or quick-set", goals: [motion], line: "The jumper, the driving finger, or the corrector."}
+  - {id: loosehands, name: "Hands drift or stop while it ticks", goals: [motion], line: "The cannon pinion's friction joint has gone slack."}
+  - {id: stemjob, name: "Crown won't click or the stem falls out", goals: [stem], line: "The setting lever has come out of the stem's groove."}
+  - {id: balancejob, name: "Replace the balance", goals: [balance], line: "One screw in from the back."}
+
+faults:
+  - sign: The rotor whirls around when you wind by the crown
+    cause: "One or both reversing wheels don't release, usually from dried lubricant."
+    fix: "Stop winding by hand. Replace the reversing wheels as a pair; the makers say not to wash them."
+    job: windhard
+    src: [watchmakerchris, wus-2322506]
+  - sign: Hand winding feels gritty, skips, or does nothing
+    cause: "Broken ratchet wheel teeth. Reported on the SW200 and, despite its redesigned teeth, the SW200-1."
+    fix: "Replace the ratchet wheel and find every broken tooth. Check the crown wheel and the reversing wheels, since a stuck reverser is what overloads the teeth."
+    job: teeth
+    src: [calibercorner-sw, wus-5480599]
+  - sign: It runs but the hands slip or lag
+    cause: "The driving wheel has lost its friction on the cannon pinion."
+    fix: "Replace the cannon pinion and its driving wheel together. This one can't be tightened like a traditional cannon pinion."
+    job: loosehands
+    src: [wrt-11734]
+  - sign: The date hangs between two numbers
+    cause: "Dry or bent date jumper, or a worn finger on the driving wheel."
+    fix: "Clean, check the jumper's tip, and oil it three times over ten-day quick-set turns."
+    job: datejob
+    src: [sellita-07:16]
+  - sign: The stem pulls out, or the crown positions feel wrong
+    cause: "The setting lever dropped out of the stem's groove, often after the release was pressed with something sharp."
+    fix: "Rebuild the keyless works from the dial side."
+    job: stemjob
+    src: [sellita-07:18, wus-5548084]
+  - sign: Amplitude under 200° after a day
+    cause: "Old oil, a tired mainspring, or a dirty escapement."
+    fix: "Full clean and oil, new mainspring or barrel. Check the pallet stones and escape teeth under magnification."
+    job: amplitude
+    src: [sellita-07:5]
+
+checks:
+  - Wind it 27 full crown turns and let it settle for an hour.
+  - "Time it dial up (CH), crown left (6H), and crown down (9H) at a 50° lift angle. Compare with the grade table."
+  - "Beat error: 0.8 ms or less (0.6 ms for Top and Chronometer)."
+  - Pull the crown out and the seconds hand should stop at once.
+  - Run the hands past midnight and watch the date change, then quick-set it through a full month.
+  - Leave it 24 hours and check the amplitude again. It should still be over 200°.

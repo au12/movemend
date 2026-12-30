@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>movemend</Name>
+  <Repository>ghcr.io/au12/movemend:latest</Repository>
+  <Registry>https://github.com/au12/movemend/pkgs/container/movemend</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/au12/movemend/issues</Support>
+  <Project>https://github.com/au12/movemend</Project>
+  <Overview>A 3D teardown and repair guide for the ETA 2824-2 and Sellita SW200-1 watch movements. Pick what is wrong, follow the repair part by part on a realistic model, then run it backward with every oil point and screw torque. Take any part out, cut the movement in half, or watch it run in slow motion. It keeps nothing on the server; your notes stay in your browser.</Overview>
+  <Category>Tools:</Category>
+  <WebUI>http://[IP]:[PORT:2824]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/au12/movemend/main/unraid/movemend.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/au12/movemend/main/icon.png</Icon>
+  <ExtraParams>--security-opt=no-new-privileges:true --read-only --tmpfs /tmp</ExtraParams>
+  <Config Name="Web port" Target="2824" Default="2824" Mode="tcp" Description="The port you open in the browser." Type="Port" Display="always" Required="true" Mask="false">2824</Config>
+  <Config Name="Time zone" Target="TZ" Default="America/New_York" Mode="" Description="Used for the container's log times." Type="Variable" Display="advanced" Required="false" Mask="false">America/New_York</Config>
+</Container>

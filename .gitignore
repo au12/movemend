@@ -1,0 +1,8 @@
+node_modules/
+dist/
+web/public/movements/
+__pycache__/
+*.pyc
+# makers' documents are fetched, not redistributed: see resources/README.md
+resources/*/documents/*
+!resources/*/documents/README.md
